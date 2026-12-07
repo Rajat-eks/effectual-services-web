@@ -1,0 +1,6 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "effectual-dev", "runtimeExecutable": "npm", "runtimeArgs": ["--prefix", "effectual-services", "run", "dev"], "port": 3000 }
+  ]
+}
